@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Session token budget",
+  "unit": "tokens",
+  "fields": [
+   {
+    "label": "Context per turn",
+    "default": 45000.0
+   },
+   {
+    "label": "Turns",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Session cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Session tokens (millions)",
+    "default": 1.35
+   },
+   {
+    "label": "Blended price per 1M (\u20ac)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Tasks per day",
+  "unit": "tasks",
+  "fields": [
+   {
+    "label": "Working minutes",
+    "default": 420.0
+   },
+   {
+    "label": "Minutes per task",
+    "default": 35.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Review load",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Diff lines",
+    "default": 850.0
+   },
+   {
+    "label": "Review speed (lines/min)",
+    "default": 25.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "First-pass success",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Tasks merged first try",
+    "default": 14.0
+   },
+   {
+    "label": "Tasks total",
+    "default": 20.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Test coverage gain",
+  "unit": "points",
+  "fields": [
+   {
+    "label": "Coverage after (%)",
+    "default": 82.0
+   },
+   {
+    "label": "Coverage before (%)",
+    "default": 64.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Time saved per week",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Tasks per week",
+    "default": 25.0
+   },
+   {
+    "label": "Minutes saved per task",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Rework share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Rework minutes",
+    "default": 90.0
+   },
+   {
+    "label": "Total minutes",
+    "default": 600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Parallel agents useful",
+  "unit": "agents",
+  "fields": [
+   {
+    "label": "Independent tasks",
+    "default": 9.0
+   },
+   {
+    "label": "Agents available",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Context reset interval",
+  "unit": "turns",
+  "fields": [
+   {
+    "label": "Window tokens",
+    "default": 200000.0
+   },
+   {
+    "label": "Growth per turn",
+    "default": 6000.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Bug escape rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Escaped bugs",
+    "default": 3.0
+   },
+   {
+    "label": "Total bugs found",
+    "default": 60.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Cost per merged PR",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Weekly spend (\u20ac)",
+    "default": 180.0
+   },
+   {
+    "label": "Merged PRs",
+    "default": 22.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
